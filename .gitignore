@@ -1,0 +1,20 @@
+﻿# Local env files
+.env
+.env.*.local
+
+# DB & media
+db.sqlite3
+media/
+media/*
+# Virtual envs
+env/
+venv/
+.venv/
+# Python / caches
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+

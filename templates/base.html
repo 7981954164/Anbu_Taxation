@@ -1,0 +1,37 @@
+﻿@'
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{% block title %}Anbu Taxation{% endblock %}</title>
+</head>
+
+<body>
+    <header>
+        <h1>Anbu Taxation</h1>
+        <nav>
+            <a href="/">Home</a> |
+            <a href="/about/">About</a> |
+            <a href="/contact/">Contact</a> |
+            <a href="/register/">Register</a> |
+            <a href="/login/">Login</a> |
+            <a href="/dashboard/">Dashboard</a>
+        </nav>
+    </header>
+
+    <hr />
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <hr />
+    <footer>
+        <p>&copy; Anbu Taxation</p>
+    </footer>
+</body>
+
+</html>
+'@ | Out-File -FilePath .\templates\base.html -Encoding utf8 -Force

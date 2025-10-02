@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>{% block title %}Anbu Taxation{% endblock %}</title>
+</head>
+
+<body>
+    <header>
+        <h1>Anbu Taxation</h1>
+        <nav>
+            <a href="/">Home</a> |
+            <a href="/about/">About</a> |
+            <a href="/contact/">Contact</a> |
+            <a href="/submit-tax/">Submit Tax</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    {% block content %}{% endblock %}
+</body>
+
+</html>

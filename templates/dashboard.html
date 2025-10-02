@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Your Documents</h2>
+<p><a href="{% url 'upload' %}">Upload new</a></p>
+<ul>
+    {% for d in docs %}
+    <li>
+        <strong>{{ d.title|default:d.file.name }}</strong>
+        - <a href="{{ d.file.url }}">download</a>
+        - uploaded {{ d.uploaded_at|date:"Y-m-d H:i" }}
+    </li>
+    {% empty %}
+    <li>No documents yet.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,19 @@
+﻿{% extends "base.html" %}
+{% block title %}Dashboard - Anbu Taxation{% endblock %}
+{% block content %}
+<h2>Dashboard</h2>
+<p>Welcome, {{ request.user.username }} — <a href="{% url 'logout' %}">Logout</a></p>
+<p><a href="{% url 'upload' %}">Upload new document</a></p>
+
+<ul>
+  {% for d in docs %}
+    <li>
+      <strong>{{ d.title|default:d.file.name }}</strong>
+      - <a href="{{ d.file.url }}">download</a>
+      - uploaded {{ d.uploaded_at|date:"Y-m-d H:i" }}
+    </li>
+  {% empty %}
+    <li>No documents uploaded yet.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
