@@ -18,3 +18,27 @@ __pycache__/
 .vscode/
 .idea/
 
+
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+staticfiles/
+
+
+# Envs
+.env
+*.env
+.env.*
+venv/
+env/
+.envrc
+
+
+# IDE
+.vscode/
+.idea/
+
