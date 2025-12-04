@@ -1,0 +1,13 @@
+<!-- tax_app/templates/tax_app/submit_tax.html -->
+{% extends "base.html" %}
+
+{% block title %}Submit Tax - Anbu Taxation{% endblock %}
+
+{% block content %}
+<h2>Submit Your Tax Record</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Submit</button>
+</form>
+{% endblock %}
